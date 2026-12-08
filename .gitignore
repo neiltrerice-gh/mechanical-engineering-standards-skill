@@ -1,0 +1,3 @@
+# Build output: the skill zip is regenerated from skill/
+*.zip
+.DS_Store
